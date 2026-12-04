@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 (unreleased)
+## 1.1.0 (2026-12-05)
 
 The trained weights are unchanged; the same three files are attached to the release v1.1.0.
 

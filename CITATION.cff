@@ -4,6 +4,7 @@ title: "Sorani-HWord Recognizer"
 abstract: "Offline recognition of handwritten Central Kurdish (Sorani) word images with an ensemble of ConvNeXt-Tiny CRNN-CTC networks, as a web page, a command-line tool and a Python library."
 type: software
 version: 1.1.0
+date-released: 2026-12-05
 license:
   - MIT
   - CC-BY-NC-4.0
