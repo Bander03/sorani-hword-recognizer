@@ -1,0 +1,6 @@
+{
+  "Test-I, unseen writers (single model, mean ± sd of 3)": {"cer": "9.00 ± 0.20%", "wer": "38.20 ± 0.62%"},
+  "Test B2, words not seen in training (single model)": {"cer": "8.64 ± 0.41%", "wer": "37.59 ± 1.59%"},
+  "Test A, unseen writers, ensemble of 3": {"cer": "8.05%", "wer": "33.92%"},
+  "Test A, ensemble + full word list (upper bound)": {"cer": "2.87%", "wer": "7.32%"}
+}

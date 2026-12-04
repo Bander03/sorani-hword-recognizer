@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the Sorani-HWord dataset. The code is MIT-licensed; the trained weights and example images are CC BY-NC 4.0."
+title: "Sorani-HWord Recognizer"
+abstract: "Offline recognition of handwritten Central Kurdish (Sorani) word images with an ensemble of ConvNeXt-Tiny CRNN-CTC networks, as a web page, a command-line tool and a Python library."
+type: software
+version: 1.1.0
+license:
+  - MIT
+  - CC-BY-NC-4.0
+repository-code: "https://github.com/Bander03/sorani-hword-recognizer"
+keywords:
+  - handwritten text recognition
+  - Central Kurdish
+  - Sorani
+  - OCR
+authors:
+  - given-names: Bander Sidiq
+    family-names: Mahmood
+    affiliation: "University of Halabja"
+  - given-names: Peshraw Ahmed
+    family-names: Abdalla
+    affiliation: "University of Halabja"
+  - given-names: Govan Anwar
+    family-names: Hassan
+    affiliation: "University of Sulaimani"
+  - given-names: Diyari A.
+    family-names: Hassan
+    affiliation: "Qaiwan International University"
+  - given-names: Nyan Hussein
+    family-names: Kak Ahmed
+    affiliation: "Sulaimani Polytechnic University"
+  - given-names: Ghareeb Salih
+    family-names: Salih
+    affiliation: "University of Sulaimani"
+references:
+  - type: dataset
+    title: "Sorani-HWord: a multi-writer dataset of handwritten Central Kurdish (Sorani) word images"
+    authors:
+      - given-names: P.A.
+        family-names: Abdalla
+      - given-names: B.
+        family-names: Sdiq
+    publisher:
+      name: Mendeley Data
+    year: 2026
+    doi: 10.17632/7g543z2yty.1

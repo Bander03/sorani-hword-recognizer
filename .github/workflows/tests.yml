@@ -1,0 +1,33 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.9", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install CPU PyTorch
+        run: python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+      - name: Install the package
+        run: python -m pip install ".[dev]"
+      - name: Run the tests (without trained weights)
+        run: python -m pytest -q
+      - name: Check the installed package (outside the source folder)
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP"
+          sorani-hwr --version
+          sorani-hwr-app --help > /dev/null
+          sorani-hwr-weights --help > /dev/null
+          python -c "import sorani_hwr, pathlib; p = pathlib.Path(sorani_hwr.__file__).parent; assert (p / 'data' / 'config.json').is_file() and (p / 'static' / 'index.html').is_file(); print('package data ok', p)"

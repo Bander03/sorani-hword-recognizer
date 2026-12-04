@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorani-HWord Recognizer</title>
+<link rel="stylesheet" href="/static/style.css?v=1.1.0">
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <div>
+      <h1>Sorani-HWord Recognizer <span class="ku" lang="ckb" dir="rtl">ناسینەوەی وشەی دەستنووسی کوردی</span></h1>
+      <p class="sub">Offline recognition of handwritten Central Kurdish (Sorani) words with an ensemble of ConvNeXt-Tiny CRNN-CTC networks.</p>
+    </div>
+    <div id="status" class="status">loading model…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel inputs">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="upload" role="tab">Upload images</button>
+      <button class="tab" data-tab="draw" role="tab">Draw a word</button>
+    </div>
+
+    <div class="tabpane" id="tab-upload">
+      <label id="drop" class="drop" for="file">
+        <input id="file" type="file" accept="image/*" multiple hidden>
+        <strong>Drop word images here</strong> or click to choose files
+        <small>One handwritten word per image (PNG, JPEG, BMP, TIFF, WebP). Up to 64 images at a time.</small>
+      </label>
+      <div id="exWrap" class="examples hidden">
+        <div class="row between"><span class="note">Examples: click an image to recognise it</span>
+          <button id="exAll" class="ghost small">Recognise all</button></div>
+        <div id="exList" class="exlist"></div>
+      </div>
+    </div>
+
+    <div class="tabpane hidden" id="tab-draw">
+      <canvas id="pad" width="900" height="300" aria-label="drawing area"></canvas>
+      <div class="row">
+        <label>Pen <input id="pen" type="range" min="2" max="14" value="6"></label>
+        <button id="clear" class="ghost">Clear</button>
+        <button id="recDraw">Recognise drawing</button>
+      </div>
+      <small class="note">The model was trained on scanned pen writing; mouse drawings are read less reliably.</small>
+    </div>
+
+    <details class="settings" open>
+      <summary>Settings</summary>
+      <div class="grid">
+        <label>Model
+          <select id="models">
+            <option value="ensemble">Ensemble of all models (best)</option>
+          </select>
+        </label>
+        <label>Word list
+          <select id="lexicon">
+            <option value="off">Off: read any letter sequence</option>
+            <option value="prefer">Prefer words from the list</option>
+            <option value="strict">Only words from the list</option>
+          </select>
+        </label>
+        <label id="penWrap" class="hidden">Preference strength
+          <input id="penalty" type="range" min="2" max="60" step="1" value="20">
+          <span id="penVal">20</span>
+        </label>
+        <label>Your own word list (optional)
+          <input id="wordlist" type="file" accept=".txt,text/plain">
+          <small class="note">UTF-8 text file, one word per line. Used instead of the installed list.</small>
+        </label>
+        <label>Flag results below
+          <select id="review">
+            <option value="">no flag</option>
+            <option value="0.5">confidence below 50%</option>
+            <option value="0.7">confidence below 70%</option>
+            <option value="0.9">confidence below 90%</option>
+          </select>
+        </label>
+      </div>
+      <p id="lexNote" class="note"></p>
+    </details>
+  </section>
+
+  <section class="panel">
+    <div class="row between">
+      <h2>Results</h2>
+      <div class="row">
+        <button id="csv" class="ghost" disabled>Download CSV</button>
+        <button id="reset" class="ghost" disabled>Clear results</button>
+      </div>
+    </div>
+    <div id="empty" class="empty">No results yet.</div>
+    <div id="results" class="results"></div>
+  </section>
+
+  <section class="panel about">
+    <h2>About the model</h2>
+    <div id="about"></div>
+  </section>
+</main>
+
+<footer class="wrap">Images are processed by the server on your own computer and are not kept after processing.</footer>
+
+<template id="card">
+  <article class="card">
+    <div class="imgs">
+      <img class="orig" alt="uploaded image">
+      <img class="net" alt="network input">
+    </div>
+    <div class="body">
+      <div class="name"></div>
+      <div class="pred" lang="ckb" dir="rtl"></div>
+      <div class="flag hidden"></div>
+      <div class="row">
+        <button class="copy ghost small">Copy</button>
+        <span class="meta"></span>
+      </div>
+      <div class="candhead">candidates · share among them</div>
+      <ol class="cands" dir="rtl"></ol>
+    </div>
+  </article>
+</template>
+<script src="/static/app.js?v=1.1.0"></script>
+</body>
+</html>

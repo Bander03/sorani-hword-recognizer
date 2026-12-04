@@ -1,0 +1,85 @@
+{
+  "model": "ConvNeXt-Tiny CRNN-CTC (Sorani-HWord)",
+  "height": 96,
+  "max_width": 320,
+  "charset": [
+    "ئ",
+    "ا",
+    "ب",
+    "ت",
+    "ج",
+    "ح",
+    "خ",
+    "د",
+    "ر",
+    "ز",
+    "س",
+    "ش",
+    "ع",
+    "غ",
+    "ف",
+    "ق",
+    "ل",
+    "م",
+    "ن",
+    "و",
+    "پ",
+    "چ",
+    "ڕ",
+    "ژ",
+    "ڤ",
+    "ک",
+    "گ",
+    "ڵ",
+    "ھ",
+    "ۆ",
+    "ی",
+    "ێ",
+    "ە"
+  ],
+  "models": [
+    {
+      "seed": 1,
+      "file": "convnext_seed1.pt",
+      "sha256": "feab52dd9d50eafffa84d0ca6382e3a2dde256e3d625088da7b41964cfa852d6",
+      "bytes": 64949642
+    },
+    {
+      "seed": 2,
+      "file": "convnext_seed2.pt",
+      "sha256": "749d667973a57bb3175552255d9438de28f498f82d634bb290d9d10c315598ac",
+      "bytes": 64949642
+    },
+    {
+      "seed": 3,
+      "file": "convnext_seed3.pt",
+      "sha256": "fbd24128d4d1350583cddd468750a1901207f1e7d593c4e9c726e9e365cc885e",
+      "bytes": 64949642
+    }
+  ],
+  "results": {
+    "Test-I, unseen writers (single model, mean ± sd of 3)": {
+      "cer": "9.00 ± 0.20%",
+      "wer": "38.20 ± 0.62%"
+    },
+    "Test B2, words not seen in training (single model)": {
+      "cer": "8.64 ± 0.41%",
+      "wer": "37.59 ± 1.59%"
+    },
+    "Test A, unseen writers, ensemble of 3": {
+      "cer": "8.05%",
+      "wer": "33.92%"
+    },
+    "Test A, ensemble + word list with about 90% of the test words": {
+      "cer": "4.22%",
+      "wer": "13.90%"
+    },
+    "Test A, ensemble + full word list (upper bound)": {
+      "cer": "2.87%",
+      "wer": "7.32%"
+    }
+  },
+  "version": "1.1.0",
+  "weights_release": "v1.1.0",
+  "results_source": "Sorani-HWord experiments (companion article, under review); dataset doi:10.17632/7g543z2yty.1"
+}

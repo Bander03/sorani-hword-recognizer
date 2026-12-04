@@ -1,0 +1,8 @@
+# Runtime packages (the same as in pyproject.toml). Install with:  pip install -r requirements.txt
+# On Windows, pip installs a CPU-only PyTorch; for an NVIDIA GPU follow https://pytorch.org/get-started/locally/
+torch>=2.0
+torchvision>=0.15
+numpy>=1.21
+opencv-python-headless>=4.5
+flask>=2.0
+rapidfuzz>=2.0

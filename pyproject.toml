@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sorani-hwr"
+version = "1.1.0"
+description = "Offline recognition of handwritten Central Kurdish (Sorani) word images"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE.txt"]
+keywords = ["handwritten text recognition", "Central Kurdish", "Sorani", "OCR", "CRNN", "CTC"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "numpy>=1.21",
+    "opencv-python-headless>=4.5",
+    "flask>=2.0",
+    "rapidfuzz>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+sorani-hwr = "sorani_hwr.cli:main"
+sorani-hwr-app = "sorani_hwr.web:main"
+sorani-hwr-weights = "sorani_hwr.weights:main"
+
+[project.urls]
+Homepage = "https://github.com/Bander03/sorani-hword-recognizer"
+Dataset = "https://doi.org/10.17632/7g543z2yty.1"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sorani_hwr = ["data/*.json", "static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

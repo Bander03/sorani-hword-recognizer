@@ -1,0 +1,18 @@
+# trained weights are distributed as release assets, not in git
+weights/*.pt
+weights/*.part
+# word lists are built locally (see lexicon/README.md)
+lexicon/*.txt
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+*.csv
+*.jsonl
+!tests/**/*.csv
+.venv/
+venv/
+.idea/
+.vscode/
