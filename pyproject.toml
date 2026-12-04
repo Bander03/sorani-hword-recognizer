@@ -7,7 +7,7 @@ name = "sorani-hwr"
 version = "1.1.0"
 description = "Offline recognition of handwritten Central Kurdish (Sorani) word images"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE.txt"]
 keywords = ["handwritten text recognition", "Central Kurdish", "Sorani", "OCR", "CRNN", "CTC"]

@@ -25,7 +25,7 @@ if not defined PY (
   python -c "import sys" >nul 2>&1 && set "PY=python"
 )
 if not defined PY (
-  echo  Python was not found. Install Python 3.9 or newer from https://www.python.org
+  echo  Python was not found. Install Python 3.10 or newer from https://www.python.org
   echo  ^(tick "Add python.exe to PATH"^) or Anaconda, then double-click this file again.
   pause
   exit /b 1

@@ -34,7 +34,7 @@ An optional word list improves the accuracy when the possible words are known in
 
 ## Installation
 
-You need Python 3.9 or newer.
+You need Python 3.10 or newer.
 
 **Easiest (Windows):** download the repository (green **Code** button → **Download ZIP**), unzip it and
 double-click **`Start_App.bat`**. On Linux or macOS run `sh start_app.sh`. The launcher asks before installing

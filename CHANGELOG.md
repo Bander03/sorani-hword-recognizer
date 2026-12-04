@@ -19,6 +19,7 @@ The trained weights are unchanged; the same three files are attached to the rele
 - `CITATION.cff`, model card, licence of the weights (`weights/LICENSE.md`).
 
 ### Changed
+- Python 3.10 or newer is required (Python 3.9 reached its end of life in October 2025).
 - Source code moved to `src/sorani_hwr/`; the web page is part of the package; `LICENSE` renamed `LICENSE.txt`.
 - `weights/config.json` moved to `src/sorani_hwr/data/config.json`; weights are also found in the user cache folder.
 - Each image is processed at its own width, so its result no longer depends on the other images of a batch.
