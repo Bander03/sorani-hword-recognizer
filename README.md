@@ -1,6 +1,7 @@
 # Sorani-HWord Recognizer
 
 [![tests](https://github.com/Bander03/sorani-hword-recognizer/actions/workflows/tests.yml/badge.svg)](https://github.com/Bander03/sorani-hword-recognizer/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24850270.svg)](https://doi.org/10.5281/zenodo.24850270)
 
 Offline recognition of handwritten **Central Kurdish (Sorani)** words. You give it an image of one handwritten
 word; it returns the word as Unicode text, with alternative readings, a confidence value and a flag for results that
@@ -248,7 +249,7 @@ Changes are listed in [CHANGELOG.md](CHANGELOG.md); the model is described in [d
 Please cite the software and the dataset (see also [CITATION.cff](CITATION.cff)):
 
 > B.S. Mahmood, P.A. Abdalla, G.A. Hassan, D.A. Hassan, N.H. Kak Ahmed, G.S. Salih. Sorani-HWord Recognizer,
-> version 1.1.0 [software], 2026. https://github.com/Bander03/sorani-hword-recognizer
+> version 1.1.0 [software], Zenodo, 2026. https://doi.org/10.5281/zenodo.24850270
 
 > P.A. Abdalla, B. Sdiq. Sorani-HWord: a multi-writer dataset of handwritten Central Kurdish (Sorani) word images
 > [dataset]. Mendeley Data, V1, 2026. https://doi.org/10.17632/7g543z2yty.1
