@@ -158,7 +158,7 @@ See [lexicon/README.md](lexicon/README.md).
 ## Accuracy
 
 Character and word error rates (CER, WER) of the released models, measured in the Sorani-HWord experiments of
-the companion article (under review). "Unseen writers" means that no image of these writers was used in training.
+the authors' study (manuscript in preparation). "Unseen writers" means that no image of these writers was used in training.
 
 | Setting | CER | WER |
 |---|---|---|

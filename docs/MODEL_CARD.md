@@ -12,7 +12,7 @@ seeds 1, 2 and 3; the release stores them in 16-bit floating point.
 **Training data.** Sorani-HWord (doi:10.17632/7g543z2yty.1): 46,347 word images from 951 forms (one writer per
 form), written in 2026 in the Sulaymaniyah and Halabja governorates, scanned at 600 dpi. Forms were split 80/10/10
 into training, validation and test writers; in addition 10% of the words were held out from training and validation.
-Details: companion article (under review).
+Details: the authors' study (manuscript in preparation).
 
 **Evaluation.** See README "Accuracy". Main figures: single model 9.00 ± 0.20% CER / 38.20 ± 0.62% WER on unseen
 writers (Test-I); ensemble 8.05% CER / 33.92% WER on Test A, 4.22% / 13.90% with a word list containing about 90% of the test
